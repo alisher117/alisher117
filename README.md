@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Alisher 👋
 
-<!--
-**alisher117/alisher117** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack developer based in Atyrau, Kazakhstan.
+I build web applications end-to-end — from API design and database
+modeling to UI implementation and deployment.
 
-Here are some ideas to get you started:
+**Stack I work with most:**
+- Frontend: TypeScript, Next.js, React, Vue, Tailwind CSS
+- Backend: Node.js, Strapi, Python
+- Tooling: Git, ESLint, Sentry, Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently:** Working on Fircaspian — [short one-line description of what it is].
+
+**Open to:** Fullstack roles, freelance projects, technical collaboration.
+
+📫 Reach me: [your email] · [LinkedIn] · [portfolio URL]
